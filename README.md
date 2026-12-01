@@ -70,8 +70,6 @@ Todo es offline y de juego: **sin deauth, sin escaneo de redes ajenas y sin expl
 5. El nick se pide **después del primer acierto** y queda guardado en el navegador.
 6. Sumate al ranking, reclamá tu premio y — si completaste todo — escribí tu mensaje en la matriz.
 
-> ¿Querés ver cómo se vendría en redes? Mirá [`REELS.md`](REELS.md): siete ideas de Reels con guión listo para grabar. *(Documento en español.)*
-
 ---
 
 ### Hardware e instalación
@@ -370,7 +368,7 @@ Convención de versionado: **cada ronda se hace copiando la carpeta anterior**, 
 
 #### Difusión
 
-Hay ideas de contenido en [`REELS.md`](REELS.md): guiones de Reels para mostrar el cartel, los retos y el premio en Instagram.
+Hay ideas para generar contenido en [`REELS.md`](REELS.md): guiones de Reels para mostrar el cartel, los retos y el premio en Instagram.
 
 ---
 
@@ -444,8 +442,6 @@ It's an offline, game-only project: **no deauth, no scanning of other networks a
 4. Read the four challenges, use the hints if you want, and submit the flags.
 5. The nickname is requested **after the first correct flag** and is stored in the browser.
 6. Join the leaderboard, claim your prize and — if you finish — write your message on the matrix.
-
-> Want to see how it looks on social? Check [`REELS.md`](REELS.md): seven Reels ideas with ready-to-shoot scripts. *(That document is in Spanish.)*
 
 ---
 
